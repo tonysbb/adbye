@@ -8,19 +8,19 @@ scriptings:
   - http_response:
       name: "订购等级"
       match: "^https?://(?:ios-api-[^.]+|api[^.]+)\\.duolingo\\.[a-z.]+/.*/users/.*\\?fields=subscriberLevel"
-      script_url: "https://raw.githubusercontent.com/TomCatXue/MyCookieCenter/refs/heads/main/scripts/tools/duolingo/duolingo.level.js"
+      script_url: "https://raw.githubusercontent.com/tonysbb/adbye/main/egern/scripts/duolingo_level.js"
       body_required: true
       timeout: 60
   - http_response:
       name: "订购配置"
       match: "^https?://(?:ios-api-[^.]+|api[^.]+)\\.duolingo\\.[a-z.]+/.*/users/.*/(?:available-features|advertisable-features).*$"
-      script_url: "https://raw.githubusercontent.com/TomCatXue/MyCookieCenter/refs/heads/main/scripts/tools/duolingo/duolingo.features.js"
+      script_url: "https://raw.githubusercontent.com/tonysbb/adbye/main/egern/scripts/duolingo_features.js"
       body_required: true
       timeout: 60
   - http_response:
       name: "订购信息"
       match: "^https?://(?:ios-api-[^.]+|api[^.]+)\\.duolingo\\.[a-z.]+/\\d{4}-\\d{1,2}-\\d{1,2}/batch"
-      script_url: "https://raw.githubusercontent.com/TomCatXue/MyCookieCenter/refs/heads/main/scripts/tools/duolingo/duolingo.batch.js"
+      script_url: "https://raw.githubusercontent.com/tonysbb/adbye/main/egern/scripts/duolingo_batch.js"
       body_required: true
       timeout: 60
 
