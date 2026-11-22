@@ -1,0 +1,30 @@
+name: "多邻国 𝕏"
+description: "多邻国会员功能解锁（Gold 家庭套餐）"
+author: "j4gm4g (原作) / TomCatXue (修复)"
+homepage: "https://github.com/TomCatXue/MyCookieCenter"
+icon: "textbook"
+
+scriptings:
+  - http_response:
+      name: "订购等级"
+      match: "^https?://(?:ios-api-[^.]+|api[^.]+)\\.duolingo\\.[a-z.]+/.*/users/.*\\?fields=subscriberLevel"
+      script_url: "https://raw.githubusercontent.com/TomCatXue/MyCookieCenter/refs/heads/main/scripts/tools/duolingo/duolingo.level.js"
+      body_required: true
+      timeout: 60
+  - http_response:
+      name: "订购配置"
+      match: "^https?://(?:ios-api-[^.]+|api[^.]+)\\.duolingo\\.[a-z.]+/.*/users/.*/(?:available-features|advertisable-features).*$"
+      script_url: "https://raw.githubusercontent.com/TomCatXue/MyCookieCenter/refs/heads/main/scripts/tools/duolingo/duolingo.features.js"
+      body_required: true
+      timeout: 60
+  - http_response:
+      name: "订购信息"
+      match: "^https?://(?:ios-api-[^.]+|api[^.]+)\\.duolingo\\.[a-z.]+/\\d{4}-\\d{1,2}-\\d{1,2}/batch"
+      script_url: "https://raw.githubusercontent.com/TomCatXue/MyCookieCenter/refs/heads/main/scripts/tools/duolingo/duolingo.batch.js"
+      body_required: true
+      timeout: 60
+
+mitm:
+  hostnames:
+    - "ios-api-*.duolingo.*"
+    - "api*.duolingo.*"
