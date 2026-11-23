@@ -30,6 +30,8 @@
   - YouTube 合并版
 - `egern/spotify.module.yaml`
   - Spotify Premium
+- `egern/duolingo.module.yaml`
+  - Duolingo Max Family
 
 ## 仓库结构
 
@@ -41,6 +43,7 @@
 └── egern
     ├── camscanner.module.yaml
     ├── busuu.module.yaml
+    ├── duolingo.module.yaml
     ├── ilovepdf.module.yaml
     ├── jpapp.module.yaml
     ├── spotify.module.yaml
@@ -49,6 +52,9 @@
     └── scripts
         ├── camscanner_query_property.js
         ├── busuu_user.js
+        ├── duolingo_batch.js
+        ├── duolingo_features.js
+        ├── duolingo_level.js
         ├── ilovepdf_user.js
         ├── rakuten_link_empty.js
         ├── respond_empty_200.js
@@ -74,6 +80,7 @@ https://raw.githubusercontent.com/tonysbb/adbye/main/egern/ilovepdf.module.yaml
 https://raw.githubusercontent.com/tonysbb/adbye/main/egern/camscanner.module.yaml
 https://raw.githubusercontent.com/tonysbb/adbye/main/egern/busuu.module.yaml
 https://raw.githubusercontent.com/tonysbb/adbye/main/egern/spotify.module.yaml
+https://raw.githubusercontent.com/tonysbb/adbye/main/egern/duolingo.module.yaml
 https://raw.githubusercontent.com/tonysbb/adbye/main/egern/youtube_ads.module.yaml
 https://raw.githubusercontent.com/tonysbb/adbye/main/egern/youtube_merged.module.yaml
 ```
@@ -103,6 +110,9 @@ https://raw.githubusercontent.com/tonysbb/adbye/main/egern/youtube_merged.module
   - 请求头处理改成 Egern `http_request`
   - URL 修正改成 Egern `http_request`
   - protobuf 响应改写改成 Egern `http_response` + `binary_body`
+- Duolingo Max Family：
+  - Loon `response` 脚本改成 Egern `http_response`
+  - 三个 JS 脚本从原作仓库复制到本仓库自托管
 
 ## 使用说明
 
@@ -132,3 +142,4 @@ https://raw.githubusercontent.com/tonysbb/adbye/main/egern/youtube_merged.module
 - `2026-04-18`：新增 YouTube 的 Egern 模块
 - `2026-04-19`：新增 YouTube 合并版模块
 - `2026-11-11`：YouTube 合并版增加网页播放器去广告规则，并在 macOS Safari 实测
+- `2026-11-23`：新增 Duolingo Max Family 模块（从 Loon 插件转换，脚本自托管）
