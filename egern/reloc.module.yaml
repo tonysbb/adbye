@@ -1,0 +1,13 @@
+name: "Reloc 防回弹"
+description: "拦截 Apple Wi-Fi/基站定位校验域名 gs-loc，配合 Reloc 做 15 公里以外的远距离虚拟定位，避免坐标回弹；Apple 地图与搜索不受影响。开启期间真实定位只靠 GPS，室内会变慢变差。"
+author: "Reukix (原作) / tonysbb (Egern 移植)"
+homepage: "https://github.com/Reukix/Reloc"
+icon: "location"
+
+rules:
+  - domain:
+      match: "gs-loc.apple.com"
+      policy: "REJECT"
+  - domain:
+      match: "gs-loc-cn.apple.com"
+      policy: "REJECT"

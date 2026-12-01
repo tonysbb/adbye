@@ -32,6 +32,8 @@
   - Spotify Premium
 - `egern/duolingo.module.yaml`
   - Duolingo Max Family
+- `egern/reloc.module.yaml`
+  - Reloc 防回弹（拦截 `gs-loc` 定位校验，来源 Reukix/Reloc）
 
 ## 仓库结构
 
