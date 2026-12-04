@@ -1,5 +1,7 @@
 # adbye
 
+状态: 在用
+
 自用 rewrite / module 仓库，当前同时维护：
 
 - Quantumult X：原始 rewrite 配置
